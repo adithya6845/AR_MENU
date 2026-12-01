@@ -1,160 +1,101 @@
-🍱 AR Bites — The Future of Dining
-<div align="center">
-🚀 Experience Food Before You Order
+# AR_MENU
 
-AR Bites is a next-generation Augmented Reality restaurant menu platform that transforms how customers explore food. Using immersive 3D visualization and WebAR technology, users can preview dishes in real-time and place them directly on their table before ordering.
+A React/Vite starter for an AR restaurant-menu concept. The repository currently contains the initial `ar-restaurant` interface rather than a completed AR ordering application.
 
+> **Current implementation status:** The repository README describes an “AR Bites” WebAR menu with 3D food models, cart/order flows, QR access, and related features. However, the checked-in application entry point is still the standard React + Vite starter: it renders a “Get started” page, a local counter, and links to React/Vite documentation and communities. The implementation should be treated as an early prototype or scaffold until the advertised AR features are added.
 
+## What is included
 
+The current app provides:
 
+- A React 19 application mounted from `src/main.jsx`.
+- A Vite development and production build setup.
+- A starter screen with a working incrementing counter.
+- Starter visual assets and CSS in `src/assets`, `src/App.css`, and `src/index.css`.
+- ESLint configuration for JavaScript/JSX files.
 
+The repository also contains a large `model-viewer-master` tree, including a vendored `model-viewer` project and its own Apache License 2.0 file. The active app is located at `model-viewer-master/ar-restaurant`.
 
+## Technology
 
+- React 19
+- Vite 8
+- JavaScript/JSX (the GitHub language summary reports TypeScript, but the active app source is `.jsx`)
+- ESLint 10
+- `@vitejs/plugin-react`
 
-</div>
-🌟 Overview
+The active app manifest currently declares only `react` and `react-dom` as runtime dependencies. It does not currently declare the AR, routing, state-management, Tailwind, Framer Motion, or QR-code packages listed in the top-level project description.
 
-Traditional restaurant menus often fail to provide a realistic understanding of portion size, presentation, and ingredients. AR Bites solves this problem by combining:
+## Prerequisites
 
-📱 Augmented Reality
-🍔 Interactive 3D Food Models
-⚡ Modern UI/UX
-🛒 Smart Ordering Experience
+- Node.js 24, matching the repository’s `.nvmrc` file in `model-viewer-master/`.
+- npm.
 
-Customers can scan a QR code, open the menu instantly on their phone, and visualize dishes directly on their dining table using AR technology.
+No environment variables are referenced by the active app, so no `.env` file is required for the current implementation.
 
-✨ Features
-🍔 Immersive 3D Food Visualization
-View realistic 3D food models
-Rotate, zoom, and inspect dishes from every angle
-High-quality .glb optimized models
-📱 Real-Time Augmented Reality
-Place food directly on your table using your phone camera
-Works with ARCore (Android) and ARKit (iOS)
-No app installation required
-⚡ Premium Modern UI/UX
-Futuristic dark-themed interface
-Smooth animations powered by Framer Motion
-Responsive design for mobile, tablet, and desktop
-🛒 Smart Cart System
-Add/remove food items easily
-Customize ingredients and quantities
-Dynamic pricing and order summary
-🔗 QR Code Integration
-Generate QR codes for instant AR access
-Seamless mobile redirection
-Restaurant table integration support
-🔍 SEO Optimized
-Dynamic meta tags for every page
-Optimized performance and indexing
-Fast loading with Vite
-🛠️ Tech Stack
-Technology	Purpose
-React 19	Frontend Framework
-Vite	Fast Build Tool
-Tailwind CSS	Styling
-Framer Motion	Animations
-Zustand	State Management
-React Router 7	Routing
-@google/model-viewer	3D & AR Rendering
-🧠 How It Works
-User opens the digital restaurant menu
-Selects a food item
-Interactive 3D model loads instantly
-User taps “View in AR”
-Food appears on the real table using the phone camera
-Customer places the order confidently
-📸 Screenshots
-🏠 Home Page
-Premium landing page with animated UI
-Featured dishes and restaurant highlights
-🍕 Menu Page
-Interactive food cards
-Dynamic categories and filtering
-🥽 AR Viewer
-Real-time AR placement
-Full 3D interaction support
+## Getting started
 
-📌 Tip: Open the website on an AR-supported mobile device for the best experience.
+Clone the repository and enter the active Vite app directory:
 
-📂 Project Structure
-src/
-├── components/        # Reusable UI Components
-│   ├── Cart
-│   ├── SEO
-│   ├── QRCode
-│   └── Navbar
-│
-├── pages/             # Main Application Pages
-│   ├── Home
-│   ├── Menu
-│   ├── ARViewer
-│   └── Checkout
-│
-├── store/             # Zustand Global State
-├── hooks/             # Custom React Hooks
-├── context/           # React Context Providers
-├── assets/            # Images & Static Assets
-│
-public/
-├── data/
-│   └── menu.json      # Menu Configuration
-│
-├── models/            # 3D Food Models (.glb)
-└── qr/                # Generated QR Codes
-🚀 Getting Started
-📋 Prerequisites
-
-Make sure you have the following installed:
-
-Node.js (v18 or above)
-npm or yarn
-⚙️ Installation
-1️⃣ Clone the Repository
-git clone https://github.com/your-username/ar-bites.git
-2️⃣ Navigate to the Project
-cd ar-bites
-3️⃣ Install Dependencies
+```bash
+git clone https://github.com/adithya6845/AR_MENU.git
+cd AR_MENU/model-viewer-master/ar-restaurant
 npm install
-4️⃣ Start Development Server
+```
+
+Start the development server:
+
+```bash
 npm run dev
-5️⃣ Open in Browser
-http://localhost:5173
-📱 AR Device Support
-Platform	Support
-Android	✅ ARCore Supported
-iPhone/iPad	✅ ARKit Supported
-Desktop	⚠️ 3D View Only
-🔥 Future Enhancements
-🤖 AI-based food recommendations
-🧾 Voice-enabled ordering assistant
-🍽️ Restaurant admin dashboard
-🌐 Multi-language support
-💳 Online payment integration
-🧠 AI nutrition analysis
-💡 Use Cases
-Restaurants
-Cafés
-Food Courts
-Cloud Kitchens
-Fine Dining Experiences
-Smart Restaurant Systems
-🤝 Contributing
+```
 
-Contributions are welcome!
+Vite will print the local URL, normally `http://localhost:5173`.
 
-Fork the repository
-Create a feature branch
-git checkout -b feature-name
-Commit your changes
-git commit -m "Added new feature"
-Push to GitHub
-git push origin feature-name
-Open a Pull Request 🎉
-📜 License
+## Available commands
 
-This project is licensed under the MIT License.
+Run these commands from `model-viewer-master/ar-restaurant`:
 
-👨‍💻 Author
+```bash
+npm run dev       # Start the Vite development server
+npm run build     # Create a production build in dist/
+npm run lint      # Run ESLint
+npm run preview   # Preview the production build locally
+```
 
-Developed with ❤️ by Adithya
+There is no test script in the active app’s `package.json`, and no repository-level GitHub Actions workflow is configured for this project. Deployment is not defined in repository configuration. GitHub metadata lists `https://ar-menu-lemon.vercel.app` as the project homepage, but the public deployment could not be verified during this review.
+
+## Project structure
+
+```text
+AR_MENU/
+├── README.md
+└── model-viewer-master/
+    ├── .nvmrc
+    └── ar-restaurant/
+        ├── package.json
+        ├── package-lock.json
+        ├── vite.config.js
+        ├── eslint.config.js
+        ├── index.html
+        ├── public/
+        └── src/
+            ├── App.jsx
+            ├── main.jsx
+            ├── App.css
+            ├── index.css
+            └── assets/
+```
+
+## License
+
+The repository has no root-level `LICENSE` file, and GitHub reports no repository license. The top-level README says “MIT License,” but that statement is not backed by a root license file, so the project’s own license status is currently **unspecified / unverified**. The nested `model-viewer-master/LICENSE` file contains the Apache License 2.0 text for that vendored tree; review third-party licensing separately before redistributing it.
+
+## Contributing
+
+Changes can be proposed through a fork and pull request. Before opening a pull request, run `npm run lint` and `npm run build` from `model-viewer-master/ar-restaurant`.
+
+## Repository maintenance notes
+
+- Add a root `.gitignore` if repository-level generated files or editor files are expected outside the nested app; the current ignore rules exist only under `model-viewer-master/ar-restaurant` and its vendored content.
+- Add a small CI workflow that installs dependencies, runs `npm run lint`, and runs `npm run build` from the nested app directory if automated verification is desired.
+- Replace the placeholder clone path and the advertised feature list in the existing documentation once the implementation and deployment match the AR menu concept.
